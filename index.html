@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Youyou Wu, Data Science and Big Data Technology undergraduate at Xi’an Jiaotong-Liverpool University. Projects, research, and student activities.">
-  <meta name="theme-color" content="#13786f">
+  <meta name="description" content="Youyou Wu — a Data Science and Big Data Technology student at XJTLU. Selected work in applied AI, simulation, and web development.">
+  <meta name="theme-color" content="#fbfafc">
   <title>Youyou Wu | Personal Homepage</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
@@ -14,64 +14,70 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="wordmark" href="#home" aria-label="Youyou Wu home">Youyou Wu</a>
+      <a class="wordmark" href="#home" aria-label="Youyou Wu home">Youyou Wu<span aria-hidden="true">.</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#work">Projects & Research</a><a href="#community">Activities</a><a href="#contact">Contact</a>
+        <a href="#about">About</a>
+        <a href="#work">Selected work</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
+
   <main id="main">
-    <section id="home" class="hero" aria-labelledby="hero-title">
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">UNDERGRADUATE STUDENT</p>
-          <h1 id="hero-title">Youyou Wu <span lang="zh-Hans">吴又又</span></h1>
-          <p class="affiliation">Data Science and Big Data Technology<br>Entrepreneur College (Taicang)<br>Xi’an Jiaotong-Liverpool University</p>
-          <p class="hero-interests">Applied AI · Simulation · Web Development</p>
-          <div class="hero-actions"><a class="button" href="mailto:Youyou.Wu24@student.xjtlu.edu.cn">Email me</a><a class="button outline" href="#work">View projects</a></div>
-          <div class="profile-links"><a href="https://github.com/youziiiwu0803-sudo">GitHub ↗</a><a href="mailto:Youyou.Wu24@student.xjtlu.edu.cn">School email ↗</a></div>
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">DATA SCIENCE · APPLIED AI · SIMULATION</p>
+        <h1 id="hero-title">Youyou <em>Wu.</em></h1>
+        <p class="name-chinese" lang="zh-Hans">吴又又</p>
+        <p class="hero-intro">Curious about data.<br>Interested in what we can build with it.</p>
+        <p class="affiliation">Undergraduate at<br>Xi’an Jiaotong-Liverpool University</p>
+        <div class="hero-actions">
+          <a class="button" href="#work">Explore my work</a>
+          <a class="text-link" href="https://github.com/youziiiwu0803-sudo">GitHub</a>
         </div>
-        <img class="portrait" src="assets/photo.jpg" width="220" height="220" alt="Youyou Wu outdoors in front of a university building" fetchpriority="high">
+      </div>
+      <figure class="portrait-block">
+        <div class="portrait-frame">
+          <img class="portrait" src="assets/photo.jpg" width="1440" height="2560" alt="Youyou Wu outdoors on a sunny day, standing in front of a university building" fetchpriority="high" decoding="async">
+        </div>
+        <figcaption><span>A little about me</span><span>Student &amp; maker</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="about container section-grid" id="about" aria-labelledby="about-title">
+      <div class="section-heading"><p class="eyebrow">INTRODUCTION</p><h2 id="about-title">A little context.</h2></div>
+      <div class="about-copy">
+        <p class="lead">I’m a Data Science student who enjoys turning ideas into things people can use.</p>
+        <p>At XJTLU, I explore applied AI, interactive experiences, and simulation. Alongside project work, I help bring students together through SCDA and the AI Gaming Club.</p>
+        <dl class="education"><div><dt>Studying</dt><dd>Data Science and Big Data Technology</dd></div><div><dt>Based at</dt><dd>Entrepreneur College · Taicang</dd></div></dl>
       </div>
     </section>
-    <div class="container content">
-      <section id="about" aria-labelledby="about-title">
-        <h2 id="about-title">About</h2>
-        <p>I’m a Data Science and Big Data Technology undergraduate at XJTLU, interested in applied AI, interactive experiences, and simulation. I enjoy turning ideas into working projects and bringing people together through student communities.</p>
-        <p class="education"><strong>Education:</strong> XJTLU, 2024–2028 (expected) <span class="separator">·</span> <strong>Interests:</strong> Data science, AI applications, and multi-agent simulation.</p>
-      </section>
-      <section id="work" aria-labelledby="work-title">
-        <h2 id="work-title">Projects & Research</h2>
-        <article class="entry">
-          <div class="entry-heading"><h3><a href="https://github.com/suuqilayyy/2026-DKUHackSon-FinClear">FinClear <span aria-hidden="true">↗</span></a></h3><span class="date">DKU Hackathon 2026</span></div>
-          <p class="entry-role">Website design & development · Team project</p>
-          <p>Designed and implemented the frontend with Lovable for an AI-powered financial literacy project. Features include contract and terminology explanations, English/Chinese language options, and accessibility-focused display settings.</p>
+
+    <section class="work container" id="work" aria-labelledby="work-title">
+      <div class="work-heading"><div><p class="eyebrow">PROJECTS &amp; RESEARCH</p><h2 id="work-title">Selected work.</h2></div><p>A few things I’ve worked on.</p></div>
+      <div class="project-list">
+        <article class="project">
+          <div class="project-heading"><p class="project-type">WEB DEVELOPMENT</p><h3>FinClear</h3><span class="project-meta">DKU Hackathon · Team project</span></div>
+          <div class="project-copy"><p>A financial-literacy website that makes complex terms easier to understand. I worked on the frontend using Lovable, including bilingual and accessibility-focused features.</p><a class="text-link project-link" href="https://github.com/suuqilayyy/2026-DKUHackSon-FinClear">View repository</a></div>
         </article>
-        <article class="entry">
-          <div class="entry-heading"><h3>Smart warehouse simulation</h3><span class="date">Jul–Aug 2026</span></div>
-          <p class="entry-role">Research project at Southeast University · NVIDIA Isaac Sim</p>
-          <p>Contributed to warehouse scene construction, conveyor configuration, and integration with the team’s robot module for picking and transport simulation.</p>
+        <article class="project">
+          <div class="project-heading"><p class="project-type">SIMULATION</p><h3>Smart warehouse</h3><span class="project-meta">Southeast University · NVIDIA Isaac Sim</span></div>
+          <div class="project-copy"><p>A warehouse simulation for robotic picking and transport. I contributed to scene construction, conveyor configuration, and integration with the team’s robot module.</p></div>
         </article>
-        <article class="entry">
-          <div class="entry-heading"><h3>Misinformation awareness & learning</h3><span class="date">Ongoing · Unpublished</span></div>
-          <p class="entry-role">Second author · Agent-based simulation & user research</p>
-          <p>Contributed to NetLogo simulation, a card-based learning pilot, questionnaire data collection and analysis, and English manuscript drafting and revision.</p>
+        <article class="project">
+          <div class="project-heading"><p class="project-type">RESEARCH</p><h3>Misinformation<br class="desktop-break"> &amp; learning</h3><span class="project-meta">Agent-based simulation · User research</span></div>
+          <div class="project-copy"><p>Exploring misinformation awareness through simulation and learning activities. My contributions include NetLogo modelling, a card-based pilot, questionnaire analysis, and manuscript revision.</p></div>
         </article>
-      </section>
-      <section id="community" aria-labelledby="community-title">
-        <h2 id="community-title">Activities</h2>
-        <ul class="activity-list">
-          <li><strong>SCDA, XJTLU — Former Vice President, IT Branch.</strong> Organised student competitions and sharing events, coordinated external mentors, and helped lead a student delegation to the DKU hackathon in 2025.</li>
-          <li><strong>AI Gaming Club, XJTLU — Co-founder & Head of Publicity.</strong> Manage WeChat content and email communications, create layouts in Xiumi, and contribute to event planning.</li>
-        </ul>
-      </section>
-      <section id="contact" class="contact-section" aria-labelledby="contact-title">
-        <h2 id="contact-title">Contact</h2>
-        <p><strong>Email:</strong> <a href="mailto:Youyou.Wu24@student.xjtlu.edu.cn">Youyou.Wu24@student.xjtlu.edu.cn</a><br><strong>GitHub:</strong> <a href="https://github.com/youziiiwu0803-sudo">youziiiwu0803-sudo</a></p>
-      </section>
-    </div>
+      </div>
+    </section>
+
+    <section class="contact container section-grid" id="contact" aria-labelledby="contact-title">
+      <div class="section-heading"><p class="eyebrow">GET IN TOUCH</p><h2 id="contact-title">Let’s connect.</h2></div>
+      <div class="contact-copy"><p>For project conversations, ideas, or a hello.</p><a class="contact-email" href="mailto:Youyou.Wu24@student.xjtlu.edu.cn">Youyou.Wu24@student.xjtlu.edu.cn</a><a class="text-link" href="https://github.com/youziiiwu0803-sudo">Find me on GitHub</a></div>
+    </section>
   </main>
-  <footer class="container site-footer"><span>© <span id="year">2026</span> Youyou Wu</span><a href="#home">Back to top ↑</a></footer>
+
+  <footer class="site-footer container"><span>© <span id="year">2026</span> Youyou Wu</span><span class="footer-note">Made with curiosity.</span><a href="#home">Back to top</a></footer>
 </body>
 </html>
